@@ -1,0 +1,7 @@
+backend/__pycache__/
+backend/simulation/__pycache__/
+backend/*.db
+frontend/node_modules/
+frontend/dist/
+*.pyc
+.env
